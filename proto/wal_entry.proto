@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package walentry;
+
+
+message WALEntry {
+    uint64 logSequenceNumber = 1;
+    bytes data = 2;
+    uint32 CRC = 3;
+    bool isCheckpoint = 4;
+}
